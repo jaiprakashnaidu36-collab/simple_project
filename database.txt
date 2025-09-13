@@ -1,0 +1,64 @@
+mysql> show databases;
++--------------------+
+| Database           |
++--------------------+
+| hello              |
+| information_schema |
+| jai                |
+| jp                 |
+| mysql              |
+| performance_schema |
+| project            |
+| sys                |
++--------------------+
+8 rows in set (0.00 sec)
+
+mysql> use project;
+Database changed
+mysql> show tables;
++-------------------+
+| Tables_in_project |
++-------------------+
+| cust_info         |
+| item              |
++-------------------+
+2 rows in set (0.00 sec)
+
+mysql> desc cust_info;
++---------+--------------+------+-----+---------+-------+
+| Field   | Type         | Null | Key | Default | Extra |
++---------+--------------+------+-----+---------+-------+
+| name    | varchar(50)  | YES  |     | NULL    |       |
+| pno     | int          | NO   | PRI | NULL    |       |
+| address | varchar(100) | YES  |     | NULL    |       |
++---------+--------------+------+-----+---------+-------+
+3 rows in set (0.04 sec)
+
+mysql> desc item;
++------------+-------------+------+-----+---------+-------+
+| Field      | Type        | Null | Key | Default | Extra |
++------------+-------------+------+-----+---------+-------+
+| intem_name | varchar(30) | YES  |     | NULL    |       |
+| item_id    | int         | NO   | PRI | NULL    |       |
+| price      | int         | YES  |     | NULL    |       |
+| warrenty   | varchar(10) | YES  |     | NULL    |       |
+| company    | varchar(20) | YES  |     | NULL    |       |
++------------+-------------+------+-----+---------+-------+
+5 rows in set (0.00 sec)
+
+mysql> select * from item;
++----------------+---------+-------+----------+-----------+
+| intem_name     | item_id | price | warrenty | company   |
++----------------+---------+-------+----------+-----------+
+| laptop         |    1024 | 70000 | 3years   | HP-VICTUS |
+| table          |    6471 |  8000 | 3years   | ikea      |
+| watch          |    6561 |  1000 | 1years   | iwatch    |
+| washingmachine |    6574 | 45000 | 4years   | IFB       |
+| mobile         |    7001 | 81000 | 2years   | APPLE     |
+| microwave      |    7211 | 21000 | 5years   | samsung   |
+| speakers       |    7412 |  9000 | 1years   | boat      |
+| mobile         |    7894 | 21000 | 1year    | VIVO      |
+| fridge         |    7991 | 41000 | 3years   | lg        |
+| hairdryer      |    9874 |  1500 | 1years   | PHILIPPS  |
+| T.V            |   73211 | 51000 | 5years   | LG        |
++----------------+---------+-------+----------+-----------+
